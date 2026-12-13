@@ -250,7 +250,7 @@ body.zoomed .hit{pointer-events:none}
 <div class="copy" id="copy">
   <p class="eb">كنافة نابلسية · تشكيلة N°1</p>
   <h1>الكنافة <em>النابلسية</em></h1>
-  <p class="sub">ثمانية أصناف، بتتعمل كل يوم على الصينية.</p>
+  <p class="sub">أصناف بتتعمل طازة كل يوم على الصينية.</p>
   <p class="phonehint">المس أي صنف تقرّب منه</p>
 </div>
 
@@ -365,7 +365,7 @@ function labelHTML(i){
 var Dk={cam:$('#cam'),base:$('#base'),frame:$('#frame'),nic:[],glow:[],label:[],hit:[]};
 var M={cam:$('#mcam'),wall:$('#mwall'),nic:[],glow:[],label:[],refl:[],pos:[]};
 var W0=144,H0=430,GAP=20,LEFT0=74;
-function nx(i){return 1440-LEFT0-W0-i*(W0+GAP)}
+function nx(i){var T=N*W0+(N-1)*GAP,X0=(1440-T)/2;return X0+(N-1-i)*(W0+GAP)}
 
 (function build(){
   var nich=$('#niches'),ui=$('#ui'),rf=$('#rf');
